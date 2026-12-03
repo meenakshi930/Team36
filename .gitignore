@@ -1,0 +1,15 @@
+target/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.log
+*.tmp
+.DS_Store
+out/
+
+# Local database files
+*.mv.db
+*.trace.db
